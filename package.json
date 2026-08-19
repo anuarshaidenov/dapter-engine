@@ -1,0 +1,50 @@
+{
+  "name": "dapter-engine",
+  "version": "0.1.0",
+  "description": "A line-oriented natural-language calculation engine: lexer, Pratt parser and typed evaluator for text like \"200 usd in eur\", \"6 m / 2 s\" or \"today + 21 days\". Zero runtime dependencies.",
+  "license": "MIT",
+  "author": "Anuar Shaidenov",
+  "type": "module",
+  "sideEffects": false,
+  "types": "./dist/index.d.ts",
+  "main": "./dist/index.js",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "docs/DESIGN.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "calculator",
+    "calculation-engine",
+    "parser",
+    "pratt-parser",
+    "units",
+    "unit-conversion",
+    "currency",
+    "percentages",
+    "date-math",
+    "natural-language",
+    "notebook",
+    "zero-dependencies"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "pnpm typecheck && pnpm test && pnpm build"
+  },
+  "devDependencies": {
+    "typescript": "~6.0.3",
+    "vitest": "^4.1.8"
+  },
+  "packageManager": "pnpm@10.32.1"
+}
