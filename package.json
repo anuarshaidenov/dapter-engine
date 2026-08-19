@@ -19,7 +19,7 @@
     "docs/DESIGN.md"
   ],
   "engines": {
-    "node": ">=18"
+    "node": ">=20"
   },
   "keywords": [
     "calculator",

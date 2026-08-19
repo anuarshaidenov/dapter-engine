@@ -1,5 +1,7 @@
 # dapter-engine
 
+[![CI](https://github.com/anuarshaidenov/dapter-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/anuarshaidenov/dapter-engine/actions/workflows/ci.yml)
+
 A calculation engine for text. Give it a block of lines and it hands back a result
 for every line that reads like a calculation, plus highlight spans for colouring
 the source. Lines that read like prose stay prose.
@@ -27,7 +29,7 @@ the 356 tests come from.
 npm install dapter-engine
 ```
 
-ESM only. Node 18 or newer.
+ESM only. Node 20 or newer.
 
 ## Use
 
